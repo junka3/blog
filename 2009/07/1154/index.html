@@ -75,6 +75,8 @@
 
     <!-- custom head -->
 
+
+    <link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css"/>
 <meta name="generator" content="Hexo 7.1.1"></head>
 
     <body>
@@ -183,6 +185,43 @@
     <div class="post-footer__meta"><p>updated at 2024-04-19</p></div> 
     <div class="post-entry__tags"><a href="/blog/tags/PHS/" class="post-tags__link button"># PHS</a><a href="/blog/tags/%E7%B5%B5%E6%96%87%E5%AD%97/" class="post-tags__link button"># 絵文字</a></div>
     <div style="margin-top:1rem;"><a target="_blank" rel="noopener" href="https://x.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Post</a><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></div>
+
+
+<section id="comments" class="post-comments">
+  <h2>コメント</h2>
+  <div id="waline"></div>
+</section>
+
+<script type="module">
+  import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+
+  init({
+    el: '#waline',
+    serverURL: 'https://junkanetcomments-kcvj214bl-junka3.vercel.app/',
+    lang: 'jp',
+
+    // 読者はアカウント登録せずに投稿可能
+    login: 'disable',
+
+    // ニックネームだけ必須
+    meta: ['nick', 'mail'],
+    requiredMeta: ['nick'],
+
+    // 画像アップロードは初期段階では無効
+    imageUploader: false,
+
+    // コメント表示件数
+    pageSize: 10
+  });
+</script>
+
+<style>
+.post-comments {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-border, #ddd);
+}
+</style>
 
 </article>
 

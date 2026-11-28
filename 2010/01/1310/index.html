@@ -79,6 +79,8 @@
 
     <!-- custom head -->
 
+
+    <link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css"/>
 <meta name="generator" content="Hexo 7.1.1"></head>
 
     <body>
@@ -186,6 +188,43 @@
     <div class="post-footer__meta"><p>updated at 2024-04-19</p></div> 
     <div class="post-entry__tags"><a href="/blog/tags/%E5%86%99%E7%9C%9F/" class="post-tags__link button"># 写真</a><a href="/blog/tags/%E5%AF%8C%E5%A3%AB%E5%B1%B1/" class="post-tags__link button"># 富士山</a><a href="/blog/tags/%E3%81%9D%E3%81%B0/" class="post-tags__link button"># そば</a><a href="/blog/tags/D50/" class="post-tags__link button"># D50</a><a href="/blog/tags/%E6%9C%88/" class="post-tags__link button"># 月</a><a href="/blog/tags/%E5%88%9D%E6%97%A5%E3%81%AE%E5%87%BA/" class="post-tags__link button"># 初日の出</a></div>
     <div style="margin-top:1rem;"><a target="_blank" rel="noopener" href="https://x.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Post</a><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></div>
+
+
+<section id="comments" class="post-comments">
+  <h2>コメント</h2>
+  <div id="waline"></div>
+</section>
+
+<script type="module">
+  import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+
+  init({
+    el: '#waline',
+    serverURL: 'https://junkanetcomments-kcvj214bl-junka3.vercel.app/',
+    lang: 'jp',
+
+    // 読者はアカウント登録せずに投稿可能
+    login: 'disable',
+
+    // ニックネームだけ必須
+    meta: ['nick', 'mail'],
+    requiredMeta: ['nick'],
+
+    // 画像アップロードは初期段階では無効
+    imageUploader: false,
+
+    // コメント表示件数
+    pageSize: 10
+  });
+</script>
+
+<style>
+.post-comments {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-border, #ddd);
+}
+</style>
 
 </article>
 
