@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>Junka</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://junka.net/blog/</id>
+  <link href="https://junka.net/blog/" rel="alternate"/>
+  <link href="https://junka.net/blog/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Junka</rights>
+  <title>Blog | 順加の巣</title>
+  <updated>2026-11-27T12:31:25.314Z</updated>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <category term="ハムスター" scheme="https://junka.net/blog/tags/%E3%83%8F%E3%83%A0%E3%82%B9%E3%82%BF%E3%83%BC/"/>
+    <category term="ペット" scheme="https://junka.net/blog/tags/%E3%83%9A%E3%83%83%E3%83%88/"/>
+    <id>https://junka.net/blog/2026/11/5081/</id>
+    <link href="https://junka.net/blog/2026/11/5081/"/>
+    <published>2026-11-27T12:19:50.000Z</published>
+    <summary>ハムスター。かわいいですよね。</summary>
+    <title>ハムスターを飼っていた話</title>
+    <updated>2026-11-27T12:31:25.314Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <category term="引っ越し" scheme="https://junka.net/blog/tags/%E5%BC%95%E3%81%A3%E8%B6%8A%E3%81%97/"/>
+    <category term="仕事" scheme="https://junka.net/blog/tags/%E4%BB%95%E4%BA%8B/"/>
+    <id>https://junka.net/blog/2026/11/5080/</id>
+    <link href="https://junka.net/blog/2026/11/5080/"/>
+    <published>2026-11-26T06:24:54.000Z</published>
+    <summary>実は家を買っていた…あとそれだけじゃなくて</summary>
+    <title>新しい家・新しい生活、それから…</title>
+    <updated>2026-11-27T12:30:41.854Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <category term="買い物" scheme="https://junka.net/blog/tags/%E8%B2%B7%E3%81%84%E7%89%A9/"/>
+    <category term="iPad" scheme="https://junka.net/blog/tags/iPad/"/>
+    <category term="ApplePencil" scheme="https://junka.net/blog/tags/ApplePencil/"/>
+    <id>https://junka.net/blog/2025/07/5079/</id>
+    <link href="https://junka.net/blog/2025/07/5079/"/>
+    <published>2025-07-17T07:51:19.000Z</published>
+    <summary>お絵描き用のiPad保護フィルムは、本当にペーパーライクフィルムでいいのか？</summary>
+    <title>Apple PencilとiPadと保護フィルムとわたし</title>
+    <updated>2025-07-17T09:01:56.973Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <category term="買い物" scheme="https://junka.net/blog/tags/%E8%B2%B7%E3%81%84%E7%89%A9/"/>
+    <category term="耳栓" scheme="https://junka.net/blog/tags/%E8%80%B3%E6%A0%93/"/>
+    <category term="Loop" scheme="https://junka.net/blog/tags/Loop/"/>
+    <id>https://junka.net/blog/2024/08/5078/</id>
+    <link href="https://junka.net/blog/2024/08/5078/"/>
+    <published>2024-08-02T00:57:22.000Z</published>
+    <summary>耳栓ユーザーは必見！買ってよかった耳栓をご紹介！</summary>
+    <title>神耳栓「Loop」</title>
+    <updated>2026-11-29T01:34:57.626Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <category term="音楽" scheme="https://junka.net/blog/tags/%E9%9F%B3%E6%A5%BD/"/>
+    <category term="violin" scheme="https://junka.net/blog/tags/violin/"/>
+    <id>https://junka.net/blog/2024/07/5077/</id>
+    <link href="https://junka.net/blog/2024/07/5077/"/>
+    <published>2024-07-26T06:16:58.000Z</published>
+    <summary>なーんでバイオリンはじめたんだっけぇ…？</summary>
+    <title>バイオリンを始めたきっかけを調査</title>
+    <updated>2024-07-26T06:28:38.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <category term="Webサービス" scheme="https://junka.net/blog/tags/Web%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/"/>
+    <category term="LeSportsac" scheme="https://junka.net/blog/tags/LeSportsac/"/>
+    <category term="ECサイト" scheme="https://junka.net/blog/tags/EC%E3%82%B5%E3%82%A4%E3%83%88/"/>
+    <id>https://junka.net/blog/2024/05/5076/</id>
+    <link href="https://junka.net/blog/2024/05/5076/"/>
+    <published>2024-05-16T07:09:35.000Z</published>
+    <summary>みんな聞いてくれ…これは実話だ</summary>
+    <title>レスポートサックが好きです</title>
+    <updated>2024-05-16T23:25:55.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <category term="子育て" scheme="https://junka.net/blog/tags/%E5%AD%90%E8%82%B2%E3%81%A6/"/>
+    <category term="引越し" scheme="https://junka.net/blog/tags/%E5%BC%95%E8%B6%8A%E3%81%97/"/>
+    <id>https://junka.net/blog/2024/04/5075/</id>
+    <link href="https://junka.net/blog/2024/04/5075/"/>
+    <published>2024-04-22T06:20:29.000Z</published>
+    <summary>久しぶりすぎるので、ここまでのあらすじをお話しします。</summary>
+    <title>これまでのあらすじ（5〜6年分）</title>
+    <updated>2024-05-16T23:26:26.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="お知らせ" scheme="https://junka.net/blog/categories/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/"/>
+    <category term="リニューアル" scheme="https://junka.net/blog/tags/%E3%83%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%A2%E3%83%AB/"/>
+    <id>https://junka.net/blog/2024/04/5074/</id>
+    <link href="https://junka.net/blog/2024/04/5074/"/>
+    <published>2024-04-20T15:09:41.000Z</published>
+    <summary>順加の巣も5月で25周年を迎えるので、リニューアルしたよ。</summary>
+    <title>サイトリニューアル（ver.12らしい）</title>
+    <updated>2024-04-20T15:51:13.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <id>https://junka.net/blog/2018/08/5073/</id>
+    <link href="https://junka.net/blog/2018/08/5073/"/>
+    <published>2018-08-05T13:00:54.000Z</published>
+    <summary>
+      <![CDATA[<p>こんにちは。初代のAppleWatchを未だに使い続けている順加さんだよ。<br>もう電池が夜まで保たないので、手首を上げたときに自動で画面をONにする機能を切ったよ。正直ちょっとだけ不便だけど、AppleWatchに求めている機能の第一はそこじゃないので目を瞑っているよ。]]>
+    </summary>
+    <title>AppleWatchに求めるもの</title>
+    <updated>2024-04-19T05:22:01.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <category term="大田区" scheme="https://junka.net/blog/tags/%E5%A4%A7%E7%94%B0%E5%8C%BA/"/>
+    <category term="子育て" scheme="https://junka.net/blog/tags/%E5%AD%90%E8%82%B2%E3%81%A6/"/>
+    <category term="うわっ" scheme="https://junka.net/blog/tags/%E3%81%86%E3%82%8F%E3%81%A3/"/>
+    <category term="保育ママ" scheme="https://junka.net/blog/tags/%E4%BF%9D%E8%82%B2%E3%83%9E%E3%83%9E/"/>
+    <category term="保育園" scheme="https://junka.net/blog/tags/%E4%BF%9D%E8%82%B2%E5%9C%92/"/>
+    <category term="家庭福祉員" scheme="https://junka.net/blog/tags/%E5%AE%B6%E5%BA%AD%E7%A6%8F%E7%A5%89%E5%93%A1/"/>
+    <category term="日本死ね" scheme="https://junka.net/blog/tags/%E6%97%A5%E6%9C%AC%E6%AD%BB%E3%81%AD/"/>
+    <id>https://junka.net/blog/2018/02/5039/</id>
+    <link href="https://junka.net/blog/2018/02/5039/"/>
+    <published>2018-02-13T03:00:15.000Z</published>
+    <summary>
+      <![CDATA[<p>こんちは！先日2月9日に大田区認可保育園入所一次選考結果が出たんだよ。<br>結果、なんとか第1希望に内定…ホッとした……<br>そう、わたしも働く母なのでもれなく保活をやったんだよ。  </p>
+<p>〜〜去年の回想〜〜]]>
+    </summary>
+    <title>大田区の保育ママ制度</title>
+    <updated>2024-04-19T05:26:58.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <category term="メモ" scheme="https://junka.net/blog/tags/%E3%83%A1%E3%83%A2/"/>
+    <category term="Royal Mail" scheme="https://junka.net/blog/tags/Royal-Mail/"/>
+    <category term="荷物追跡" scheme="https://junka.net/blog/tags/%E8%8D%B7%E7%89%A9%E8%BF%BD%E8%B7%A1/"/>
+    <id>https://junka.net/blog/2017/11/5050/</id>
+    <link href="https://junka.net/blog/2017/11/5050/"/>
+    <published>2017-11-20T03:30:02.000Z</published>
+    <summary>
+      <![CDATA[<p>たまーに、通販で個人輸入することがあるので、あとどのぐらいで届くんだろ？みたいな目安をたてるためにメモしておくよ。<br>現地での発送はRoyal Mailって書いてあった。<br>国内の配送は郵便局だった。  </p>
+<p>引受<br>11月9日]]>
+    </summary>
+    <title>UKからの荷物が届くまでの追跡記録（Royal Mail）</title>
+    <updated>2024-04-19T05:27:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="作ってみた" scheme="https://junka.net/blog/categories/%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F/"/>
+    <id>https://junka.net/blog/2017/11/5046/</id>
+    <link href="https://junka.net/blog/2017/11/5046/"/>
+    <published>2017-11-12T01:00:29.000Z</published>
+    <summary>
+      <![CDATA[<p>ちょっと色々あって、リードディフューザーを作ることになったんだ。<br>リードディフューザーとは、こういうやつ  </p>
+<img]]>
+    </summary>
+    <title>リードディフューザーを作ってみた</title>
+    <updated>2024-04-19T05:26:58.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="日記" scheme="https://junka.net/blog/categories/%E6%97%A5%E8%A8%98/"/>
+    <category term="絵日記" scheme="https://junka.net/blog/categories/%E7%B5%B5%E6%97%A5%E8%A8%98/"/>
+    <category term="子育て" scheme="https://junka.net/blog/tags/%E5%AD%90%E8%82%B2%E3%81%A6/"/>
+    <category term="結婚記念日" scheme="https://junka.net/blog/tags/%E7%B5%90%E5%A9%9A%E8%A8%98%E5%BF%B5%E6%97%A5/"/>
+    <category term="育休" scheme="https://junka.net/blog/tags/%E8%82%B2%E4%BC%91/"/>
+    <category term="育児休暇" scheme="https://junka.net/blog/tags/%E8%82%B2%E5%85%90%E4%BC%91%E6%9A%87/"/>
+    <id>https://junka.net/blog/2016/05/5032/</id>
+    <link href="https://junka.net/blog/2016/05/5032/"/>
+    <published>2016-05-20T22:51:08.000Z</published>
+    <summary>
+      <![CDATA[<p>赤ちゃんが生まれて早くも5ヶ月が経とうとしています。  </p>
+<p>出産という大仕事を終えてホッとしたのも束の間、今度は引越しをするなど、目まぐるしく環境が変化して、さぞや体力的にもキツイことでしょう。  </p>
+<p>と思いきや、全然平気だったよ。]]>
+    </summary>
+    <title>出産した頃を振り返る</title>
+    <updated>2024-04-19T05:26:58.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="日記" scheme="https://junka.net/blog/categories/%E6%97%A5%E8%A8%98/"/>
+    <category term="出産" scheme="https://junka.net/blog/tags/%E5%87%BA%E7%94%A3/"/>
+    <category term="子育て" scheme="https://junka.net/blog/tags/%E5%AD%90%E8%82%B2%E3%81%A6/"/>
+    <id>https://junka.net/blog/2016/02/5026/</id>
+    <link href="https://junka.net/blog/2016/02/5026/"/>
+    <published>2016-02-04T03:00:59.000Z</published>
+    <summary>
+      <![CDATA[<p>こんにちは。<br>このブログしか見てないかたは、あれ、順加さん、出産どうなったのかな？予定日12月下旬だったよね？とお思いかと…  </p>
+<p><strong>産まれたよ＼(^o^)／</strong>  </p>
+<p>12月31日誕生、3250gの女の子です！]]>
+    </summary>
+    <title>女児誕生</title>
+    <updated>2024-04-19T05:26:58.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="雑談" scheme="https://junka.net/blog/categories/%E9%9B%91%E8%AB%87/"/>
+    <category term="懸賞" scheme="https://junka.net/blog/tags/%E6%87%B8%E8%B3%9E/"/>
+    <category term="通販" scheme="https://junka.net/blog/tags/%E9%80%9A%E8%B2%A9/"/>
+    <category term="問い合わせ" scheme="https://junka.net/blog/tags/%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/"/>
+    <category term="稲庭うどん" scheme="https://junka.net/blog/tags/%E7%A8%B2%E5%BA%AD%E3%81%86%E3%81%A9%E3%82%93/"/>
+    <id>https://junka.net/blog/2015/12/5017/</id>
+    <link href="https://junka.net/blog/2015/12/5017/"/>
+    <published>2015-12-25T02:30:40.000Z</published>
+    <summary>
+      <![CDATA[<p>大学生の頃に、たまたま手に入れたチラシからずっと使ってきたけど、最近は諸々の理由で全然買ってないちょっとマイナーな通販化粧品があるんだけど、なんとなくご縁かなと思って退会してない。]]>
+    </summary>
+    <title>DM止めるだけの要請が何故か退会の話に発展したでござる</title>
+    <updated>2024-04-19T05:27:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="作ってみた" scheme="https://junka.net/blog/categories/%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F/"/>
+    <category term="裁縫" scheme="https://junka.net/blog/tags/%E8%A3%81%E7%B8%AB/"/>
+    <category term="スリング" scheme="https://junka.net/blog/tags/%E3%82%B9%E3%83%AA%E3%83%B3%E3%82%B0/"/>
+    <category term="手芸" scheme="https://junka.net/blog/tags/%E6%89%8B%E8%8A%B8/"/>
+    <category term="手袋" scheme="https://junka.net/blog/tags/%E6%89%8B%E8%A2%8B/"/>
+    <id>https://junka.net/blog/2015/12/5023/</id>
+    <link href="https://junka.net/blog/2015/12/5023/"/>
+    <published>2015-12-16T02:30:01.000Z</published>
+    <summary>
+      <![CDATA[<p>ま、生まれてくる子のために作ったもののご紹介コーナーなんですけど。<br>先日<a href="/blog/2015/12/4987">モビール</a>が完成したところなんだけど、他にも色々作ったんだよ。  </p>
+<h4 id="リング無しスリング"><a]]>
+    </summary>
+    <title>最近の手芸</title>
+    <updated>2024-04-19T05:26:59.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="作ってみた" scheme="https://junka.net/blog/categories/%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F/"/>
+    <category term="メリー" scheme="https://junka.net/blog/tags/%E3%83%A1%E3%83%AA%E3%83%BC/"/>
+    <category term="モビール" scheme="https://junka.net/blog/tags/%E3%83%A2%E3%83%93%E3%83%BC%E3%83%AB/"/>
+    <category term="羊毛フェルト" scheme="https://junka.net/blog/tags/%E7%BE%8A%E6%AF%9B%E3%83%95%E3%82%A7%E3%83%AB%E3%83%88/"/>
+    <id>https://junka.net/blog/2015/12/4987/</id>
+    <link href="https://junka.net/blog/2015/12/4987/"/>
+    <published>2015-12-11T02:30:22.000Z</published>
+    <summary>
+      <![CDATA[<p>羊毛フェルトを使ってマスコットを8個ぐらい作って、針金とひもで吊るしてモビールにしてみたよ。<br>なんでもかんでも自分で作っちゃうわたし…<br>お腹の子がこの世界に出てきたら見てもらうんだい。<br>真っ先に家の人がものすごい食いつきを見せているけどな！肩に乗せて仕事に]]>
+    </summary>
+    <title>子が生まれるのでかわいいものを作った</title>
+    <updated>2024-04-19T05:27:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="日記" scheme="https://junka.net/blog/categories/%E6%97%A5%E8%A8%98/"/>
+    <category term="買い物" scheme="https://junka.net/blog/tags/%E8%B2%B7%E3%81%84%E7%89%A9/"/>
+    <category term="ドラム式洗濯機" scheme="https://junka.net/blog/tags/%E3%83%89%E3%83%A9%E3%83%A0%E5%BC%8F%E6%B4%97%E6%BF%AF%E6%A9%9F/"/>
+    <category term="粉石けん" scheme="https://junka.net/blog/tags/%E7%B2%89%E7%9F%B3%E3%81%91%E3%82%93/"/>
+    <id>https://junka.net/blog/2015/12/5011/</id>
+    <link href="https://junka.net/blog/2015/12/5011/"/>
+    <published>2015-12-08T02:30:48.000Z</published>
+    <summary>
+      <![CDATA[<p>もうすぐ赤ちゃんが産まれるので、色々準備をしている順加さんだよ。  </p>
+<p>今時、情報過多で何を信じればって部分もあるんだけど、洗濯洗剤についてもそうで、大人のものと一緒に洗うなとか、合成洗剤はダメだとか…個人的にはそこまで気にするかぁ！？って思いではあるけど…。]]>
+    </summary>
+    <title>粉石けんで洗濯してみよう。ドラム式洗濯機で！</title>
+    <updated>2024-04-19T05:26:59.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="作ってみた" scheme="https://junka.net/blog/categories/%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F/"/>
+    <category term="Amazon" scheme="https://junka.net/blog/tags/Amazon/"/>
+    <category term="工作" scheme="https://junka.net/blog/tags/%E5%B7%A5%E4%BD%9C/"/>
+    <category term="段ボール" scheme="https://junka.net/blog/tags/%E6%AE%B5%E3%83%9C%E3%83%BC%E3%83%AB/"/>
+    <id>https://junka.net/blog/2015/12/5007/</id>
+    <link href="https://junka.net/blog/2015/12/5007/"/>
+    <published>2015-12-04T02:30:33.000Z</published>
+    <summary>
+      <![CDATA[<p>色々と自分で作っちゃうのが大好きな順加さんだよ。  </p>
+<p>妊娠して、もうだいぶお腹が大きくなってきたので、ちょっとかがむ姿勢とか遠くのものを取ったりとかキツイし危ないってことで、ごみ箱を作ることにしました。  </p>
+<p>え？つまりどういうこと？]]>
+    </summary>
+    <title>Amazonの箱でごみ箱を作った</title>
+    <updated>2024-04-19T05:26:58.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Junka</name>
+    </author>
+    <category term="日記" scheme="https://junka.net/blog/categories/%E6%97%A5%E8%A8%98/"/>
+    <category term="買い物" scheme="https://junka.net/blog/tags/%E8%B2%B7%E3%81%84%E7%89%A9/"/>
+    <category term="Apple Watch" scheme="https://junka.net/blog/tags/Apple-Watch/"/>
+    <category term="IL BISONTE" scheme="https://junka.net/blog/tags/IL-BISONTE/"/>
+    <category term="ヌメ革" scheme="https://junka.net/blog/tags/%E3%83%8C%E3%83%A1%E9%9D%A9/"/>
+    <category term="イルビソンテ" scheme="https://junka.net/blog/tags/%E3%82%A4%E3%83%AB%E3%83%93%E3%82%BD%E3%83%B3%E3%83%86/"/>
+    <id>https://junka.net/blog/2015/12/5005/</id>
+    <link href="https://junka.net/blog/2015/12/5005/"/>
+    <published>2015-12-01T02:30:17.000Z</published>
+    <summary>
+      <![CDATA[<p><a href="/blog/2015/11/4997">Apple Watchのバンドを新調してヌメ革バンドを手に入れた話</a>をしたけど、早くもその後のお話だよ。]]>
+    </summary>
+    <title>ヌメ革バンドを少し日光浴させた結果</title>
+    <updated>2024-04-19T05:26:58.000Z</updated>
+  </entry>
+</feed>
