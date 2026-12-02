@@ -220,8 +220,8 @@
       <name>Junka</name>
     </author>
     <category term="日記" scheme="https://junka.net/blog/categories/%E6%97%A5%E8%A8%98/"/>
-    <category term="出産" scheme="https://junka.net/blog/tags/%E5%87%BA%E7%94%A3/"/>
     <category term="子育て" scheme="https://junka.net/blog/tags/%E5%AD%90%E8%82%B2%E3%81%A6/"/>
+    <category term="出産" scheme="https://junka.net/blog/tags/%E5%87%BA%E7%94%A3/"/>
     <id>https://junka.net/blog/2016/02/5026/</id>
     <link href="https://junka.net/blog/2016/02/5026/"/>
     <published>2016-02-04T03:00:59.000Z</published>
@@ -332,8 +332,8 @@
     <category term="買い物" scheme="https://junka.net/blog/tags/%E8%B2%B7%E3%81%84%E7%89%A9/"/>
     <category term="Apple Watch" scheme="https://junka.net/blog/tags/Apple-Watch/"/>
     <category term="IL BISONTE" scheme="https://junka.net/blog/tags/IL-BISONTE/"/>
-    <category term="ヌメ革" scheme="https://junka.net/blog/tags/%E3%83%8C%E3%83%A1%E9%9D%A9/"/>
     <category term="イルビソンテ" scheme="https://junka.net/blog/tags/%E3%82%A4%E3%83%AB%E3%83%93%E3%82%BD%E3%83%B3%E3%83%86/"/>
+    <category term="ヌメ革" scheme="https://junka.net/blog/tags/%E3%83%8C%E3%83%A1%E9%9D%A9/"/>
     <id>https://junka.net/blog/2015/12/5005/</id>
     <link href="https://junka.net/blog/2015/12/5005/"/>
     <published>2015-12-01T02:30:17.000Z</published>
