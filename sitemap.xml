@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://junka.net/blog/2026/12/5082/</loc>
+    
+    <lastmod>2026-12-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2024/08/5078/</loc>
     
     <lastmod>2026-11-29</lastmod>
@@ -182,7 +191,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/04/36/</loc>
+    <loc>https://junka.net/blog/2000/05/37/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -191,7 +200,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/05/37/</loc>
+    <loc>https://junka.net/blog/2000/04/36/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -254,7 +263,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/10/71/</loc>
+    <loc>https://junka.net/blog/2000/11/74/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -263,7 +272,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/11/74/</loc>
+    <loc>https://junka.net/blog/2000/10/71/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -344,15 +353,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/10/193/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2001/10/194/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -362,7 +362,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/12/192/</loc>
+    <loc>https://junka.net/blog/2001/10/193/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -372,6 +372,15 @@
   
   <url>
     <loc>https://junka.net/blog/2001/12/156/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2001/12/192/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -407,7 +416,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/04/236/</loc>
+    <loc>https://junka.net/blog/2003/04/287/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -416,7 +425,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/04/287/</loc>
+    <loc>https://junka.net/blog/2003/04/236/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -614,7 +623,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/02/354/</loc>
+    <loc>https://junka.net/blog/2005/02/324/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -623,7 +632,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/02/324/</loc>
+    <loc>https://junka.net/blog/2005/02/354/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -650,15 +659,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/02/357/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2005/02/261/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -669,6 +669,15 @@
   
   <url>
     <loc>https://junka.net/blog/2005/03/262/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2005/02/357/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -713,7 +722,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/07/237/</loc>
+    <loc>https://junka.net/blog/2005/07/271/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -722,7 +731,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/07/271/</loc>
+    <loc>https://junka.net/blog/2005/07/237/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -758,7 +767,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/08/348/</loc>
+    <loc>https://junka.net/blog/2005/09/326/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -767,7 +776,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/09/326/</loc>
+    <loc>https://junka.net/blog/2005/08/348/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -794,15 +803,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/09/276/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2005/09/389/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -812,7 +812,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2005/09/276/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2005/09/391/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2005/10/393/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -831,15 +849,6 @@
   
   <url>
     <loc>https://junka.net/blog/2005/10/394/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2005/10/393/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -956,7 +965,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/04/361/</loc>
+    <loc>https://junka.net/blog/2006/04/362/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -965,7 +974,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/04/362/</loc>
+    <loc>https://junka.net/blog/2006/04/361/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -983,15 +992,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/05/365/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2006/05/364/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -1001,7 +1001,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/05/367/</loc>
+    <loc>https://junka.net/blog/2006/05/365/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1019,7 +1019,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/06/369/</loc>
+    <loc>https://junka.net/blog/2006/05/367/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1029,6 +1029,15 @@
   
   <url>
     <loc>https://junka.net/blog/2006/06/370/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2006/06/369/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1118,7 +1127,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/10/968/</loc>
+    <loc>https://junka.net/blog/2006/10/967/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1127,7 +1136,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/10/967/</loc>
+    <loc>https://junka.net/blog/2006/10/968/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1235,6 +1244,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2006/12/494/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2006/12/495/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -1245,15 +1263,6 @@
   
   <url>
     <loc>https://junka.net/blog/2006/12/962/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2006/12/494/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1334,7 +1343,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/02/507/</loc>
+    <loc>https://junka.net/blog/2007/02/477/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1343,7 +1352,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/02/477/</loc>
+    <loc>https://junka.net/blog/2007/02/507/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1361,7 +1370,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/03/483/</loc>
+    <loc>https://junka.net/blog/2007/03/508/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1370,7 +1379,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/03/508/</loc>
+    <loc>https://junka.net/blog/2007/03/483/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1388,15 +1397,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/04/527/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2007/04/525/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -1406,7 +1406,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/04/545/</loc>
+    <loc>https://junka.net/blog/2007/04/527/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1416,6 +1416,15 @@
   
   <url>
     <loc>https://junka.net/blog/2007/04/529/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2007/04/545/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1505,7 +1514,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/09/1018/</loc>
+    <loc>https://junka.net/blog/2007/09/594/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1514,7 +1523,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/09/594/</loc>
+    <loc>https://junka.net/blog/2007/09/1018/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1586,7 +1595,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/01/651/</loc>
+    <loc>https://junka.net/blog/2008/02/621/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1595,7 +1604,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/02/621/</loc>
+    <loc>https://junka.net/blog/2008/01/651/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1640,7 +1649,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/02/1061/</loc>
+    <loc>https://junka.net/blog/2008/02/1063/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1649,7 +1658,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/02/1063/</loc>
+    <loc>https://junka.net/blog/2008/02/1061/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1811,15 +1820,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/05/686/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/05/1071/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -1829,7 +1829,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2008/05/686/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2008/05/689/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/05/711/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -1848,15 +1866,6 @@
   
   <url>
     <loc>https://junka.net/blog/2008/06/694/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2008/05/711/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2027,7 +2036,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/08/779/</loc>
+    <loc>https://junka.net/blog/2008/08/790/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2036,7 +2045,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/08/790/</loc>
+    <loc>https://junka.net/blog/2008/08/779/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2072,6 +2081,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2008/09/947/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2008/09/763/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -2082,15 +2100,6 @@
   
   <url>
     <loc>https://junka.net/blog/2008/09/1110/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2008/09/947/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2171,7 +2180,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/10/804/</loc>
+    <loc>https://junka.net/blog/2008/10/805/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2180,7 +2189,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/10/805/</loc>
+    <loc>https://junka.net/blog/2008/10/804/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2306,7 +2315,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/12/981/</loc>
+    <loc>https://junka.net/blog/2008/12/1100/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2324,7 +2333,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/12/1100/</loc>
+    <loc>https://junka.net/blog/2008/12/981/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2522,7 +2531,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/1007/</loc>
+    <loc>https://junka.net/blog/2009/05/1142/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2531,7 +2540,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/1142/</loc>
+    <loc>https://junka.net/blog/2009/05/1007/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2558,7 +2567,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/909/</loc>
+    <loc>https://junka.net/blog/2009/05/1013/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2567,7 +2576,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/1013/</loc>
+    <loc>https://junka.net/blog/2009/05/909/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2603,7 +2612,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/06/911/</loc>
+    <loc>https://junka.net/blog/2009/07/1157/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2612,7 +2621,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/07/1157/</loc>
+    <loc>https://junka.net/blog/2009/06/911/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2639,15 +2648,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/07/1184/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/07/1187/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -2666,7 +2666,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/08/1193/</loc>
+    <loc>https://junka.net/blog/2009/07/1184/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2676,6 +2676,15 @@
   
   <url>
     <loc>https://junka.net/blog/2009/08/1194/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/08/1193/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2711,7 +2720,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/08/1211/</loc>
+    <loc>https://junka.net/blog/2009/08/1209/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2720,7 +2729,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/08/1209/</loc>
+    <loc>https://junka.net/blog/2009/08/1211/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2756,6 +2765,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2009/08/1227/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2009/08/1228/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -2774,34 +2792,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/08/1227/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/08/1230/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/08/1231/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/08/1232/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2819,7 +2810,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/08/1238/</loc>
+    <loc>https://junka.net/blog/2009/08/1230/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/08/1232/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2829,6 +2829,15 @@
   
   <url>
     <loc>https://junka.net/blog/2009/08/1239/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/08/1238/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2855,7 +2864,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/09/1253/</loc>
+    <loc>https://junka.net/blog/2009/09/1254/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2864,7 +2873,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/09/1254/</loc>
+    <loc>https://junka.net/blog/2009/09/1253/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2882,15 +2891,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/10/1263/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/10/1262/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -2900,7 +2900,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/10/1266/</loc>
+    <loc>https://junka.net/blog/2009/10/1263/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -2910,6 +2910,15 @@
   
   <url>
     <loc>https://junka.net/blog/2009/10/1267/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/10/1266/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3071,15 +3080,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1346/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2010/02/1347/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -3089,7 +3089,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1352/</loc>
+    <loc>https://junka.net/blog/2010/02/1346/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3098,7 +3098,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1360/</loc>
+    <loc>https://junka.net/blog/2010/02/1352/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3117,6 +3117,15 @@
   
   <url>
     <loc>https://junka.net/blog/2010/02/1358/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2010/02/1360/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3233,7 +3242,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/08/1426/</loc>
+    <loc>https://junka.net/blog/2010/08/1427/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3251,7 +3260,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/08/1427/</loc>
+    <loc>https://junka.net/blog/2010/08/1426/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3395,15 +3404,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2013/09/2575/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2013/09/2541/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -3413,7 +3413,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2013/10/2680/</loc>
+    <loc>https://junka.net/blog/2013/09/2575/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3440,7 +3440,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2014/01/2746/</loc>
+    <loc>https://junka.net/blog/2013/10/2680/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3450,6 +3450,15 @@
   
   <url>
     <loc>https://junka.net/blog/2013/12/2705/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2014/01/2746/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3485,15 +3494,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2014/01/2929/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2014/01/4638/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -3503,7 +3503,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2014/01/4741/</loc>
+    <loc>https://junka.net/blog/2014/01/2929/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3513,6 +3513,15 @@
   
   <url>
     <loc>https://junka.net/blog/2014/01/4776/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2014/01/4741/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3638,7 +3647,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/1999/08/28/</loc>
+    <loc>https://junka.net/blog/1999/08/32/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3647,7 +3656,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/1999/08/32/</loc>
+    <loc>https://junka.net/blog/1999/08/28/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3773,7 +3782,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/12/78/</loc>
+    <loc>https://junka.net/blog/2000/11/76/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3782,7 +3791,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/11/76/</loc>
+    <loc>https://junka.net/blog/2000/12/78/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3800,6 +3809,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2001/03/153/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2001/03/131/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -3809,7 +3827,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/03/153/</loc>
+    <loc>https://junka.net/blog/2001/05/106/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3827,7 +3845,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/05/106/</loc>
+    <loc>https://junka.net/blog/2001/07/154/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3846,15 +3864,6 @@
   
   <url>
     <loc>https://junka.net/blog/2001/08/135/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2001/07/154/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3953,7 +3962,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/07/216/</loc>
+    <loc>https://junka.net/blog/2003/08/322/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -3962,7 +3971,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/08/322/</loc>
+    <loc>https://junka.net/blog/2003/07/216/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4025,7 +4034,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2004/04/121/</loc>
+    <loc>https://junka.net/blog/2004/03/96/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4034,7 +4043,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2004/03/96/</loc>
+    <loc>https://junka.net/blog/2004/04/121/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4052,7 +4061,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/02/303/</loc>
+    <loc>https://junka.net/blog/2005/02/302/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4061,7 +4070,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/02/302/</loc>
+    <loc>https://junka.net/blog/2005/02/303/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4079,15 +4088,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/02/256/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2005/02/337/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -4097,7 +4097,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/02/255/</loc>
+    <loc>https://junka.net/blog/2005/02/256/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4107,6 +4107,15 @@
   
   <url>
     <loc>https://junka.net/blog/2005/02/258/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2005/02/255/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4295,6 +4304,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2006/07/418/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2006/07/417/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -4313,7 +4331,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/07/418/</loc>
+    <loc>https://junka.net/blog/2006/07/421/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4323,15 +4341,6 @@
   
   <url>
     <loc>https://junka.net/blog/2006/07/415/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2006/07/421/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4448,7 +4457,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/12/460/</loc>
+    <loc>https://junka.net/blog/2006/12/467/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4457,7 +4466,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/12/467/</loc>
+    <loc>https://junka.net/blog/2006/12/460/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4538,7 +4547,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/03/490/</loc>
+    <loc>https://junka.net/blog/2007/03/484/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4547,7 +4556,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/03/484/</loc>
+    <loc>https://junka.net/blog/2007/03/490/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4565,7 +4574,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/04/524/</loc>
+    <loc>https://junka.net/blog/2007/03/523/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4574,7 +4583,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/03/523/</loc>
+    <loc>https://junka.net/blog/2007/04/524/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4619,34 +4628,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/06/515/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2007/06/514/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2007/05/513/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2007/06/1047/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4664,7 +4646,25 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/06/536/</loc>
+    <loc>https://junka.net/blog/2007/06/515/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2007/06/1047/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2007/06/514/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4674,6 +4674,15 @@
   
   <url>
     <loc>https://junka.net/blog/2007/06/535/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2007/06/536/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4700,15 +4709,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/07/1048/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2007/07/565/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -4718,7 +4718,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/07/566/</loc>
+    <loc>https://junka.net/blog/2007/07/1048/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4736,7 +4736,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/07/569/</loc>
+    <loc>https://junka.net/blog/2007/07/566/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4745,7 +4745,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/08/548/</loc>
+    <loc>https://junka.net/blog/2007/07/569/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4763,6 +4763,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2007/08/548/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2007/08/553/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -4772,7 +4781,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/08/540/</loc>
+    <loc>https://junka.net/blog/2007/08/556/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4781,7 +4790,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/08/556/</loc>
+    <loc>https://junka.net/blog/2007/08/540/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4844,15 +4853,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/10/1025/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2007/10/600/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -4863,6 +4863,15 @@
   
   <url>
     <loc>https://junka.net/blog/2007/10/602/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2007/10/1025/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4889,15 +4898,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/12/580/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2007/12/581/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -4907,7 +4907,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/01/608/</loc>
+    <loc>https://junka.net/blog/2007/12/580/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -4917,6 +4917,15 @@
   
   <url>
     <loc>https://junka.net/blog/2007/12/562/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/01/608/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5015,7 +5024,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/03/657/</loc>
+    <loc>https://junka.net/blog/2008/03/655/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5024,7 +5033,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/03/655/</loc>
+    <loc>https://junka.net/blog/2008/03/657/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5042,7 +5051,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/04/642/</loc>
+    <loc>https://junka.net/blog/2008/04/641/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5051,7 +5060,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/04/641/</loc>
+    <loc>https://junka.net/blog/2008/04/642/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5069,7 +5078,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/04/666/</loc>
+    <loc>https://junka.net/blog/2008/04/664/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5078,7 +5087,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/04/664/</loc>
+    <loc>https://junka.net/blog/2008/04/666/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5132,7 +5141,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/05/688/</loc>
+    <loc>https://junka.net/blog/2008/05/687/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5141,7 +5150,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/05/687/</loc>
+    <loc>https://junka.net/blog/2008/05/688/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5213,15 +5222,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/06/730/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/06/733/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -5232,6 +5232,15 @@
   
   <url>
     <loc>https://junka.net/blog/2008/06/752/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/06/730/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5510,7 +5519,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/11/1098/</loc>
+    <loc>https://junka.net/blog/2008/12/1099/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5528,7 +5537,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/12/1099/</loc>
+    <loc>https://junka.net/blog/2008/11/1098/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5753,7 +5762,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/04/1137/</loc>
+    <loc>https://junka.net/blog/2009/04/1136/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5762,7 +5771,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/04/1136/</loc>
+    <loc>https://junka.net/blog/2009/04/1137/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5798,7 +5807,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/1141/</loc>
+    <loc>https://junka.net/blog/2009/05/1006/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5807,7 +5816,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/1006/</loc>
+    <loc>https://junka.net/blog/2009/05/1141/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -5843,15 +5852,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/06/1149/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/06/924/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -5862,6 +5862,15 @@
   
   <url>
     <loc>https://junka.net/blog/2009/06/1150/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/06/1149/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6023,15 +6032,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/08/1226/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/08/1220/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -6042,6 +6042,15 @@
   
   <url>
     <loc>https://junka.net/blog/2009/08/1222/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/08/1226/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6203,6 +6212,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2010/01/1321/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2010/01/1322/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -6221,15 +6239,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/01/1321/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2010/01/1330/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -6239,7 +6248,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/01/1336/</loc>
+    <loc>https://junka.net/blog/2010/01/1335/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6248,7 +6257,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/01/1335/</loc>
+    <loc>https://junka.net/blog/2010/01/1336/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6302,7 +6311,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1363/</loc>
+    <loc>https://junka.net/blog/2010/02/1365/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6311,7 +6320,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1365/</loc>
+    <loc>https://junka.net/blog/2010/02/1363/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6338,7 +6347,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1374/</loc>
+    <loc>https://junka.net/blog/2010/02/1375/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6347,7 +6356,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1375/</loc>
+    <loc>https://junka.net/blog/2010/02/1374/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6383,15 +6392,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/03/1401/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2010/03/1402/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -6401,7 +6401,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/03/1406/</loc>
+    <loc>https://junka.net/blog/2010/03/1401/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6411,6 +6411,15 @@
   
   <url>
     <loc>https://junka.net/blog/2010/03/1407/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2010/03/1406/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6455,7 +6464,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/05/1420/</loc>
+    <loc>https://junka.net/blog/2010/05/1419/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6464,7 +6473,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/05/1419/</loc>
+    <loc>https://junka.net/blog/2010/05/1420/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6527,7 +6536,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2011/03/1453/</loc>
+    <loc>https://junka.net/blog/2011/03/1450/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6536,7 +6545,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2011/03/1450/</loc>
+    <loc>https://junka.net/blog/2011/03/1453/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6572,25 +6581,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2011/11/1470/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2013/06/1581/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2013/06/1820/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6608,34 +6599,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2011/11/1470/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2013/06/1820/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2013/06/1893/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2013/07/2308/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2013/07/2343/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2013/07/2350/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6653,7 +6635,25 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2013/08/2437/</loc>
+    <loc>https://junka.net/blog/2013/07/2343/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2013/07/2308/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2013/07/2350/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6663,6 +6663,15 @@
   
   <url>
     <loc>https://junka.net/blog/2013/08/2434/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2013/08/2437/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6743,7 +6752,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2014/10/4865/</loc>
+    <loc>https://junka.net/blog/2014/11/4871/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6752,7 +6761,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2014/11/4871/</loc>
+    <loc>https://junka.net/blog/2014/10/4865/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6779,15 +6788,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2015/04/4922/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2015/04/4923/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -6797,7 +6797,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2015/04/4938/</loc>
+    <loc>https://junka.net/blog/2015/04/4922/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6807,6 +6807,15 @@
   
   <url>
     <loc>https://junka.net/blog/2015/09/4946/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2015/04/4938/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6851,7 +6860,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/1999/06/20/</loc>
+    <loc>https://junka.net/blog/1999/06/85/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6860,7 +6869,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/1999/06/85/</loc>
+    <loc>https://junka.net/blog/1999/06/20/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6941,25 +6950,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/1999/08/30/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/1999/09/34/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/1999/09/10/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -6977,6 +6968,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/1999/09/10/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/1999/09/11/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -6986,7 +6986,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/1999/10/6/</loc>
+    <loc>https://junka.net/blog/1999/08/30/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7004,6 +7004,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/1999/10/7/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/1999/11/8/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7013,7 +7022,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/1999/10/7/</loc>
+    <loc>https://junka.net/blog/1999/10/6/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7049,7 +7058,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/01/15/</loc>
+    <loc>https://junka.net/blog/2000/01/13/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7058,7 +7067,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/01/13/</loc>
+    <loc>https://junka.net/blog/2000/01/15/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7085,7 +7094,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/02/87/</loc>
+    <loc>https://junka.net/blog/2000/02/86/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7094,7 +7103,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/02/86/</loc>
+    <loc>https://junka.net/blog/2000/02/87/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7121,15 +7130,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/02/92/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2000/02/93/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7139,7 +7139,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/03/62/</loc>
+    <loc>https://junka.net/blog/2000/02/92/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7157,16 +7157,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/04/49/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2000/03/66/</loc>
+    <loc>https://junka.net/blog/2000/03/62/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7184,7 +7175,34 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2000/03/66/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2000/04/49/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2000/04/50/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2000/04/18/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7203,15 +7221,6 @@
   
   <url>
     <loc>https://junka.net/blog/2000/04/53/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2000/04/18/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7256,7 +7265,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/07/123/</loc>
+    <loc>https://junka.net/blog/2000/07/46/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7265,7 +7274,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/07/46/</loc>
+    <loc>https://junka.net/blog/2000/07/123/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7283,7 +7292,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/07/125/</loc>
+    <loc>https://junka.net/blog/2000/07/124/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7292,7 +7301,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/07/124/</loc>
+    <loc>https://junka.net/blog/2000/07/125/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7310,7 +7319,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/08/101/</loc>
+    <loc>https://junka.net/blog/2000/08/17/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7319,7 +7328,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/08/17/</loc>
+    <loc>https://junka.net/blog/2000/08/101/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7346,24 +7355,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/09/103/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2000/09/67/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2000/09/129/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7373,7 +7364,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2000/09/103/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2000/10/69/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2000/09/67/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7409,7 +7418,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/01/147/</loc>
+    <loc>https://junka.net/blog/2000/12/145/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7418,7 +7427,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2000/12/145/</loc>
+    <loc>https://junka.net/blog/2001/01/147/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7445,6 +7454,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2001/04/133/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2001/03/132/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7463,7 +7481,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/04/133/</loc>
+    <loc>https://junka.net/blog/2001/05/105/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7473,15 +7491,6 @@
   
   <url>
     <loc>https://junka.net/blog/2001/06/107/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2001/05/105/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7526,15 +7535,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/09/166/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2001/09/242/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7544,7 +7544,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/09/196/</loc>
+    <loc>https://junka.net/blog/2001/09/166/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7562,7 +7562,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/10/160/</loc>
+    <loc>https://junka.net/blog/2001/09/196/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7580,6 +7580,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2001/10/160/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2001/11/158/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7589,7 +7598,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/12/190/</loc>
+    <loc>https://junka.net/blog/2001/12/191/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7598,7 +7607,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2001/12/191/</loc>
+    <loc>https://junka.net/blog/2001/12/190/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7634,7 +7643,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/03/295/</loc>
+    <loc>https://junka.net/blog/2003/03/247/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7643,7 +7652,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/03/247/</loc>
+    <loc>https://junka.net/blog/2003/03/295/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7661,15 +7670,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/03/253/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2003/03/292/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7679,16 +7679,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/03/291/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2003/03/288/</loc>
+    <loc>https://junka.net/blog/2003/03/253/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7706,7 +7697,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2003/03/288/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2003/03/289/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2003/03/291/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7733,6 +7742,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2003/05/232/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2003/05/231/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7751,25 +7769,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/05/232/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2003/06/225/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2003/06/223/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7796,6 +7796,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2003/06/223/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2003/07/220/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7805,7 +7814,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/07/221/</loc>
+    <loc>https://junka.net/blog/2003/07/218/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7814,7 +7823,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/07/218/</loc>
+    <loc>https://junka.net/blog/2003/07/221/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7859,24 +7868,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/08/199/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2003/08/252/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2003/08/211/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7887,6 +7878,24 @@
   
   <url>
     <loc>https://junka.net/blog/2003/08/210/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2003/08/199/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2003/08/252/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -7913,24 +7922,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/09/183/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2003/09/181/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2003/09/182/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -7940,7 +7931,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2003/09/183/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2003/09/198/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2003/09/181/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8003,7 +8012,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/12/207/</loc>
+    <loc>https://junka.net/blog/2003/12/174/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8012,7 +8021,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/12/174/</loc>
+    <loc>https://junka.net/blog/2003/12/207/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8030,7 +8039,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2003/12/243/</loc>
+    <loc>https://junka.net/blog/2004/01/203/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8039,7 +8048,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2004/01/203/</loc>
+    <loc>https://junka.net/blog/2003/12/243/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8066,7 +8075,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2004/02/169/</loc>
+    <loc>https://junka.net/blog/2004/02/168/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8075,7 +8084,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2004/02/168/</loc>
+    <loc>https://junka.net/blog/2004/02/169/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8129,15 +8138,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2004/05/117/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2004/05/116/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -8147,7 +8147,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2004/06/140/</loc>
+    <loc>https://junka.net/blog/2004/05/117/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8157,6 +8157,15 @@
   
   <url>
     <loc>https://junka.net/blog/2004/08/139/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2004/06/140/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8183,15 +8192,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/01/300/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2005/01/332/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -8202,6 +8202,15 @@
   
   <url>
     <loc>https://junka.net/blog/2005/01/299/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2005/01/300/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8246,15 +8255,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/02/260/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2005/02/355/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -8264,7 +8264,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/03/249/</loc>
+    <loc>https://junka.net/blog/2005/02/260/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2005/03/264/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8282,7 +8291,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/04/339/</loc>
+    <loc>https://junka.net/blog/2005/03/249/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8291,7 +8300,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/03/264/</loc>
+    <loc>https://junka.net/blog/2005/04/339/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8336,6 +8345,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2005/07/272/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2005/07/342/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -8354,7 +8372,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/07/272/</loc>
+    <loc>https://junka.net/blog/2005/07/238/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8372,7 +8390,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/07/238/</loc>
+    <loc>https://junka.net/blog/2005/08/380/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8390,7 +8408,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/08/380/</loc>
+    <loc>https://junka.net/blog/2005/08/274/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8408,7 +8426,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2005/08/274/</loc>
+    <loc>https://junka.net/blog/2005/08/358/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8418,15 +8436,6 @@
   
   <url>
     <loc>https://junka.net/blog/2005/08/349/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2005/08/358/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8552,6 +8561,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2006/01/282/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2006/01/330/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -8570,24 +8588,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/01/345/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2006/01/282/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2006/01/331/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -8597,7 +8597,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/02/386/</loc>
+    <loc>https://junka.net/blog/2006/01/345/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2006/02/321/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8615,7 +8624,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/02/321/</loc>
+    <loc>https://junka.net/blog/2006/02/386/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2006/02/308/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8642,16 +8660,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/02/308/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2006/03/399/</loc>
+    <loc>https://junka.net/blog/2006/03/313/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8669,7 +8678,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/03/313/</loc>
+    <loc>https://junka.net/blog/2006/03/399/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8723,6 +8732,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2006/05/379/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2006/05/934/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -8759,16 +8777,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/06/376/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2006/05/379/</loc>
+    <loc>https://junka.net/blog/2006/06/374/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8786,7 +8795,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/06/374/</loc>
+    <loc>https://junka.net/blog/2006/06/376/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8867,15 +8876,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/09/408/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2006/09/1039/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -8885,7 +8885,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/09/409/</loc>
+    <loc>https://junka.net/blog/2006/09/408/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8895,6 +8895,15 @@
   
   <url>
     <loc>https://junka.net/blog/2006/09/410/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2006/09/409/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -8948,6 +8957,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2006/09/445/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2006/09/444/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -8966,25 +8984,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/09/445/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2006/09/433/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2006/10/447/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9002,25 +9002,16 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2006/10/447/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2006/10/448/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2006/10/1042/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2006/10/452/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9038,7 +9029,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/10/414/</loc>
+    <loc>https://junka.net/blog/2006/10/452/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2006/10/1042/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9065,6 +9065,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2006/10/414/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2006/11/439/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -9075,6 +9084,15 @@
   
   <url>
     <loc>https://junka.net/blog/2006/11/955/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2006/11/436/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9101,15 +9119,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/11/436/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2006/11/454/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -9128,7 +9137,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/11/457/</loc>
+    <loc>https://junka.net/blog/2006/11/456/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9137,7 +9146,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/11/456/</loc>
+    <loc>https://junka.net/blog/2006/11/457/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9173,7 +9182,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/12/468/</loc>
+    <loc>https://junka.net/blog/2006/12/469/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9182,7 +9191,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2006/12/469/</loc>
+    <loc>https://junka.net/blog/2006/12/468/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9236,7 +9245,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/01/437/</loc>
+    <loc>https://junka.net/blog/2007/01/965/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9254,6 +9263,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2007/01/437/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2007/01/442/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -9263,7 +9281,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/01/965/</loc>
+    <loc>https://junka.net/blog/2007/01/475/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9282,15 +9300,6 @@
   
   <url>
     <loc>https://junka.net/blog/2007/01/476/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2007/01/475/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9335,7 +9344,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/02/500/</loc>
+    <loc>https://junka.net/blog/2007/01/1044/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9344,7 +9353,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/01/1044/</loc>
+    <loc>https://junka.net/blog/2007/02/500/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9380,7 +9389,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/03/479/</loc>
+    <loc>https://junka.net/blog/2007/03/480/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9389,7 +9398,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/03/480/</loc>
+    <loc>https://junka.net/blog/2007/03/479/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9416,7 +9425,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/03/485/</loc>
+    <loc>https://junka.net/blog/2007/03/510/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9425,7 +9434,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/03/510/</loc>
+    <loc>https://junka.net/blog/2007/03/485/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9461,7 +9470,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/04/544/</loc>
+    <loc>https://junka.net/blog/2007/04/541/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9470,7 +9479,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/04/541/</loc>
+    <loc>https://junka.net/blog/2007/04/544/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9488,15 +9497,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/05/542/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2007/05/531/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -9506,7 +9506,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/05/532/</loc>
+    <loc>https://junka.net/blog/2007/05/542/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9533,6 +9533,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2007/05/532/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2007/06/534/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -9543,15 +9552,6 @@
   
   <url>
     <loc>https://junka.net/blog/2007/06/516/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2007/06/537/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9578,7 +9578,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/07/589/</loc>
+    <loc>https://junka.net/blog/2007/06/537/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9596,7 +9596,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/07/567/</loc>
+    <loc>https://junka.net/blog/2007/07/589/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9605,7 +9605,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/07/564/</loc>
+    <loc>https://junka.net/blog/2007/07/567/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9623,7 +9623,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/08/551/</loc>
+    <loc>https://junka.net/blog/2007/07/564/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9642,6 +9642,15 @@
   
   <url>
     <loc>https://junka.net/blog/2007/08/1049/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2007/08/551/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9695,15 +9704,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/09/592/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2007/09/1017/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -9714,6 +9714,15 @@
   
   <url>
     <loc>https://junka.net/blog/2007/09/593/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2007/09/592/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9785,15 +9794,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/10/604/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2007/10/601/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -9812,7 +9812,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/10/606/</loc>
+    <loc>https://junka.net/blog/2007/10/604/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9830,25 +9830,16 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2007/10/606/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2007/10/614/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2007/11/575/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2007/11/577/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9866,7 +9857,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/11/559/</loc>
+    <loc>https://junka.net/blog/2007/11/577/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9875,7 +9866,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2007/12/1026/</loc>
+    <loc>https://junka.net/blog/2007/11/559/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9902,7 +9893,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/01/609/</loc>
+    <loc>https://junka.net/blog/2007/11/575/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2007/12/1026/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9920,7 +9920,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2008/01/609/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2008/01/1027/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/01/618/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -9939,15 +9957,6 @@
   
   <url>
     <loc>https://junka.net/blog/2008/01/648/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2008/01/618/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10055,15 +10064,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/02/629/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/02/1062/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -10074,6 +10074,15 @@
   
   <url>
     <loc>https://junka.net/blog/2008/02/630/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/02/629/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10109,7 +10118,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/03/632/</loc>
+    <loc>https://junka.net/blog/2008/03/611/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10127,7 +10136,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/03/611/</loc>
+    <loc>https://junka.net/blog/2008/03/632/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10217,15 +10226,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/03/680/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/03/677/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -10244,7 +10244,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2008/03/680/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2008/03/679/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/03/682/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10271,7 +10289,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/03/682/</loc>
+    <loc>https://junka.net/blog/2008/03/644/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10290,15 +10308,6 @@
   
   <url>
     <loc>https://junka.net/blog/2008/03/647/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2008/03/644/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10361,7 +10370,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/04/660/</loc>
+    <loc>https://junka.net/blog/2008/04/661/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10370,7 +10379,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/04/661/</loc>
+    <loc>https://junka.net/blog/2008/04/660/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10388,15 +10397,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/04/665/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/04/667/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -10406,7 +10406,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/04/703/</loc>
+    <loc>https://junka.net/blog/2008/04/665/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10416,6 +10416,15 @@
   
   <url>
     <loc>https://junka.net/blog/2008/04/668/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/04/703/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10478,15 +10487,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/05/1088/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/05/1103/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -10496,7 +10496,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/05/709/</loc>
+    <loc>https://junka.net/blog/2008/05/1088/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10514,15 +10514,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/05/745/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/05/710/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -10532,25 +10523,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2008/05/745/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/05/709/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2008/05/1073/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2008/05/691/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2008/05/670/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10577,6 +10568,24 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2008/05/670/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/05/691/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2008/05/669/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -10595,7 +10604,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/06/747/</loc>
+    <loc>https://junka.net/blog/2008/06/746/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10604,7 +10613,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/06/746/</loc>
+    <loc>https://junka.net/blog/2008/06/747/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10676,15 +10685,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/06/941/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/06/735/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -10695,6 +10695,15 @@
   
   <url>
     <loc>https://junka.net/blog/2008/06/736/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/06/941/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10721,15 +10730,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/07/714/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/07/712/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -10748,7 +10748,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/07/1055/</loc>
+    <loc>https://junka.net/blog/2008/07/714/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10766,7 +10766,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/07/716/</loc>
+    <loc>https://junka.net/blog/2008/07/1056/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10775,7 +10775,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/07/1056/</loc>
+    <loc>https://junka.net/blog/2008/07/1055/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10793,15 +10793,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/07/718/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/07/697/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -10811,7 +10802,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2008/07/716/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2008/07/942/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/07/718/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10856,6 +10865,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2008/08/771/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2008/07/1077/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -10883,7 +10901,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/08/771/</loc>
+    <loc>https://junka.net/blog/2008/08/775/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10893,15 +10911,6 @@
   
   <url>
     <loc>https://junka.net/blog/2008/08/773/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2008/08/775/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10973,7 +10982,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/08/1079/</loc>
+    <loc>https://junka.net/blog/2008/08/817/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -10982,7 +10991,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/08/817/</loc>
+    <loc>https://junka.net/blog/2008/08/1079/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11018,15 +11027,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/09/757/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/08/756/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -11036,7 +11036,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/09/1082/</loc>
+    <loc>https://junka.net/blog/2008/09/757/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11045,7 +11045,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/09/725/</loc>
+    <loc>https://junka.net/blog/2008/09/1082/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11072,6 +11072,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2008/09/725/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2008/09/758/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -11090,7 +11099,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/09/1084/</loc>
+    <loc>https://junka.net/blog/2008/09/783/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11099,7 +11108,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/09/783/</loc>
+    <loc>https://junka.net/blog/2008/09/1084/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11117,7 +11126,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/09/731/</loc>
+    <loc>https://junka.net/blog/2008/09/1107/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11126,7 +11135,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/09/1107/</loc>
+    <loc>https://junka.net/blog/2008/09/731/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11162,7 +11171,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/09/792/</loc>
+    <loc>https://junka.net/blog/2008/09/1109/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11171,7 +11180,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/09/1109/</loc>
+    <loc>https://junka.net/blog/2008/09/792/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11234,7 +11243,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/10/843/</loc>
+    <loc>https://junka.net/blog/2008/10/1113/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11243,7 +11252,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/10/1113/</loc>
+    <loc>https://junka.net/blog/2008/10/843/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11333,7 +11342,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/10/950/</loc>
+    <loc>https://junka.net/blog/2008/10/789/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11342,7 +11351,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/10/789/</loc>
+    <loc>https://junka.net/blog/2008/10/950/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11405,7 +11414,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/11/823/</loc>
+    <loc>https://junka.net/blog/2008/11/1118/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11414,7 +11423,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/11/1118/</loc>
+    <loc>https://junka.net/blog/2008/11/823/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11432,15 +11441,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/11/822/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2008/11/932/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -11450,7 +11450,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/11/846/</loc>
+    <loc>https://junka.net/blog/2008/11/822/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11460,6 +11460,15 @@
   
   <url>
     <loc>https://junka.net/blog/2008/11/827/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2008/11/846/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11558,7 +11567,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/12/979/</loc>
+    <loc>https://junka.net/blog/2008/12/851/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11567,7 +11576,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/12/851/</loc>
+    <loc>https://junka.net/blog/2008/12/979/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11612,7 +11621,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/12/858/</loc>
+    <loc>https://junka.net/blog/2008/12/859/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11630,7 +11639,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2008/12/859/</loc>
+    <loc>https://junka.net/blog/2008/12/858/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11693,6 +11702,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2009/01/864/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2009/01/1104/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -11711,15 +11729,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/01/864/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/01/991/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -11729,7 +11738,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/01/992/</loc>
+    <loc>https://junka.net/blog/2009/01/1119/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11747,7 +11756,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/01/1119/</loc>
+    <loc>https://junka.net/blog/2009/01/992/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11766,6 +11775,15 @@
   
   <url>
     <loc>https://junka.net/blog/2009/01/869/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/01/993/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11793,15 +11811,6 @@
   
   <url>
     <loc>https://junka.net/blog/2009/01/1120/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/01/993/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11855,6 +11864,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2009/02/1093/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2009/02/892/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -11864,7 +11882,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/02/1093/</loc>
+    <loc>https://junka.net/blog/2009/02/984/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11882,7 +11900,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/02/984/</loc>
+    <loc>https://junka.net/blog/2009/02/881/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/03/884/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11918,24 +11945,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/03/884/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/03/983/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/03/894/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -11945,7 +11954,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/02/881/</loc>
+    <loc>https://junka.net/blog/2009/03/983/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11981,7 +11990,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/03/897/</loc>
+    <loc>https://junka.net/blog/2009/03/898/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -11990,7 +11999,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/03/898/</loc>
+    <loc>https://junka.net/blog/2009/03/897/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12026,15 +12035,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/04/998/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/03/997/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -12044,7 +12044,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/04/1125/</loc>
+    <loc>https://junka.net/blog/2009/04/998/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12054,6 +12054,15 @@
   
   <url>
     <loc>https://junka.net/blog/2009/04/1133/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/04/1125/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12179,7 +12188,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/1122/</loc>
+    <loc>https://junka.net/blog/2009/05/916/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12188,7 +12197,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/916/</loc>
+    <loc>https://junka.net/blog/2009/05/1122/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12233,15 +12242,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/1009/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/05/1146/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -12251,7 +12251,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/1011/</loc>
+    <loc>https://junka.net/blog/2009/05/1009/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12278,7 +12278,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/918/</loc>
+    <loc>https://junka.net/blog/2009/05/1011/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12288,6 +12288,15 @@
   
   <url>
     <loc>https://junka.net/blog/2009/05/919/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/05/918/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12314,15 +12323,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/05/1012/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/05/1148/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -12332,7 +12332,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/06/922/</loc>
+    <loc>https://junka.net/blog/2009/05/1012/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12342,6 +12342,15 @@
   
   <url>
     <loc>https://junka.net/blog/2009/06/923/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/06/922/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12368,7 +12377,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/07/1154/</loc>
+    <loc>https://junka.net/blog/2009/07/1155/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12377,7 +12386,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/07/1155/</loc>
+    <loc>https://junka.net/blog/2009/07/1154/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12413,6 +12422,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2009/07/1161/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2009/07/1163/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -12431,25 +12449,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/07/1161/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/07/1165/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/07/1167/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12512,6 +12512,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2009/07/1167/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2009/07/1177/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -12557,7 +12566,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/07/1189/</loc>
+    <loc>https://junka.net/blog/2009/07/1190/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12566,7 +12575,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/07/1190/</loc>
+    <loc>https://junka.net/blog/2009/07/1189/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12602,6 +12611,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2009/08/1202/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2009/08/1201/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -12612,15 +12630,6 @@
   
   <url>
     <loc>https://junka.net/blog/2009/08/1204/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/08/1202/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12692,15 +12701,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/08/1224/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/08/1223/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -12710,7 +12710,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/08/1235/</loc>
+    <loc>https://junka.net/blog/2009/08/1224/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12720,6 +12720,15 @@
   
   <url>
     <loc>https://junka.net/blog/2009/08/1234/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/08/1235/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12755,15 +12764,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/09/1243/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/09/1244/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -12773,16 +12773,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/09/1247/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/09/1248/</loc>
+    <loc>https://junka.net/blog/2009/09/1243/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12809,6 +12800,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2009/09/1247/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2009/09/1250/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -12818,16 +12818,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/09/1251/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/09/1256/</loc>
+    <loc>https://junka.net/blog/2009/09/1248/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12845,7 +12836,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/09/1259/</loc>
+    <loc>https://junka.net/blog/2009/09/1258/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12854,7 +12845,25 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/09/1258/</loc>
+    <loc>https://junka.net/blog/2009/09/1256/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/09/1251/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/09/1259/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12881,7 +12890,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/10/1277/</loc>
+    <loc>https://junka.net/blog/2009/10/1275/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12890,7 +12899,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/10/1275/</loc>
+    <loc>https://junka.net/blog/2009/10/1277/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12908,7 +12917,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/11/1284/</loc>
+    <loc>https://junka.net/blog/2009/11/1285/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12917,7 +12926,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/11/1285/</loc>
+    <loc>https://junka.net/blog/2009/11/1284/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -12962,6 +12971,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2009/11/1297/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2009/11/1293/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -12980,25 +12998,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/11/1297/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2009/12/1299/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/12/1304/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13016,25 +13016,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2009/12/1305/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/12/1307/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2009/12/1308/</loc>
+    <loc>https://junka.net/blog/2009/12/1304/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13052,7 +13034,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/01/1310/</loc>
+    <loc>https://junka.net/blog/2009/12/1305/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/12/1308/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13070,7 +13061,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/01/1311/</loc>
+    <loc>https://junka.net/blog/2010/01/1310/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2009/12/1307/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13080,6 +13080,15 @@
   
   <url>
     <loc>https://junka.net/blog/2010/01/1312/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2010/01/1311/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13106,7 +13115,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/01/1323/</loc>
+    <loc>https://junka.net/blog/2010/01/1320/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13115,7 +13124,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/01/1320/</loc>
+    <loc>https://junka.net/blog/2010/01/1326/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2010/01/1323/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13142,7 +13160,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/01/1326/</loc>
+    <loc>https://junka.net/blog/2010/01/1332/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13169,34 +13187,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/01/1333/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2010/01/1332/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2010/01/1338/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2010/01/1334/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2010/01/1333/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13214,7 +13214,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/01/1340/</loc>
+    <loc>https://junka.net/blog/2010/01/1338/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13232,6 +13232,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2010/02/1342/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2010/02/1345/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -13241,7 +13250,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1342/</loc>
+    <loc>https://junka.net/blog/2010/01/1340/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13268,7 +13277,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1350/</loc>
+    <loc>https://junka.net/blog/2010/02/1351/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13277,7 +13286,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1351/</loc>
+    <loc>https://junka.net/blog/2010/02/1350/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13322,15 +13331,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/02/1368/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2010/02/1366/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -13340,7 +13340,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2010/02/1368/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2010/02/1373/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2010/02/1377/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13377,15 +13395,6 @@
   
   <url>
     <loc>https://junka.net/blog/2010/02/1380/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2010/02/1377/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13448,15 +13457,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/03/1394/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2010/03/1395/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -13466,16 +13466,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/03/1399/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2010/03/1396/</loc>
+    <loc>https://junka.net/blog/2010/03/1394/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13493,7 +13484,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2010/03/1396/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2010/03/1397/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2010/03/1399/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13520,15 +13529,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/03/1404/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2010/03/1408/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -13539,6 +13539,15 @@
   
   <url>
     <loc>https://junka.net/blog/2010/03/1409/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2010/03/1404/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13583,6 +13592,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2010/09/1428/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2010/06/1424/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -13601,7 +13619,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2010/09/1428/</loc>
+    <loc>https://junka.net/blog/2010/11/1434/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13620,15 +13638,6 @@
   
   <url>
     <loc>https://junka.net/blog/2010/11/1433/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2010/11/1434/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13709,7 +13718,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2011/09/1455/</loc>
+    <loc>https://junka.net/blog/2011/03/1452/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13718,7 +13727,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2011/03/1452/</loc>
+    <loc>https://junka.net/blog/2011/09/1455/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13754,15 +13763,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2011/10/1465/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2011/10/1461/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -13772,7 +13772,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2011/10/1466/</loc>
+    <loc>https://junka.net/blog/2011/10/1465/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13799,7 +13799,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2011/10/1466/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2011/12/1471/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2012/02/1473/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13826,15 +13844,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2012/02/1473/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2013/06/1869/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -13844,7 +13853,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2013/06/1891/</loc>
+    <loc>https://junka.net/blog/2013/06/1871/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13853,7 +13862,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2013/06/1871/</loc>
+    <loc>https://junka.net/blog/2013/06/1891/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13898,7 +13907,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2013/07/1998/</loc>
+    <loc>https://junka.net/blog/2013/07/2297/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13907,7 +13916,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2013/07/2297/</loc>
+    <loc>https://junka.net/blog/2013/07/1998/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -13943,24 +13952,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2013/08/2363/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2013/08/2384/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2013/08/2377/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -13979,7 +13970,25 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2013/08/2363/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2013/08/2382/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2013/08/2384/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14015,7 +14024,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2013/09/2546/</loc>
+    <loc>https://junka.net/blog/2013/09/2508/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14033,16 +14042,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2013/09/2508/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2013/09/2583/</loc>
+    <loc>https://junka.net/blog/2013/09/2546/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14052,6 +14052,15 @@
   
   <url>
     <loc>https://junka.net/blog/2013/09/2603/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2013/09/2583/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14096,15 +14105,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2014/01/2782/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2014/01/2751/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -14114,7 +14114,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2014/01/2829/</loc>
+    <loc>https://junka.net/blog/2014/01/2782/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14124,6 +14124,15 @@
   
   <url>
     <loc>https://junka.net/blog/2014/01/2784/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2014/01/2829/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14186,25 +14195,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2014/02/4804/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2014/02/4799/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/2014/02/4813/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14222,7 +14213,16 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2014/07/4847/</loc>
+    <loc>https://junka.net/blog/2014/02/4804/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2014/02/4813/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14232,6 +14232,15 @@
   
   <url>
     <loc>https://junka.net/blog/2014/04/4841/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://junka.net/blog/2014/07/4847/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14285,7 +14294,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2014/12/4878/</loc>
+    <loc>https://junka.net/blog/2015/01/4883/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14294,7 +14303,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2015/01/4883/</loc>
+    <loc>https://junka.net/blog/2014/12/4878/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14366,15 +14375,6 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2015/09/4962/</loc>
-    
-    <lastmod>2024-04-19</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://junka.net/blog/2015/10/4970/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -14384,7 +14384,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2015/10/4963/</loc>
+    <loc>https://junka.net/blog/2015/09/4962/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14402,6 +14402,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/2015/11/4989/</loc>
+    
+    <lastmod>2024-04-19</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/2015/11/4983/</loc>
     
     <lastmod>2024-04-19</lastmod>
@@ -14411,7 +14420,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/2015/11/4989/</loc>
+    <loc>https://junka.net/blog/2015/10/4963/</loc>
     
     <lastmod>2024-04-19</lastmod>
     
@@ -14528,7 +14537,7 @@
   </url>
   
   <url>
-    <loc>https://junka.net/blog/assets/mt/assets_c/2011/09/20110619_121417_NIKON-D50.html</loc>
+    <loc>https://junka.net/blog/assets/mt/assets_c/2009/01/090113_wendy.html</loc>
     
     <lastmod>2017-04-20</lastmod>
     
@@ -14538,15 +14547,6 @@
   
   <url>
     <loc>https://junka.net/blog/assets/mt/assets_c/2009/02/090205_wendy1.html</loc>
-    
-    <lastmod>2017-04-20</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://junka.net/blog/assets/mt/assets_c/2009/01/090113_wendy.html</loc>
     
     <lastmod>2017-04-20</lastmod>
     
@@ -14573,6 +14573,15 @@
   </url>
   
   <url>
+    <loc>https://junka.net/blog/assets/mt/assets_c/2011/09/20110619_121417_NIKON-D50.html</loc>
+    
+    <lastmod>2017-04-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://junka.net/blog/assets/html/080906_dropBall/dropBall.html</loc>
     
     <lastmod>2008-09-06</lastmod>
@@ -14584,7 +14593,7 @@
 
   <url>
     <loc>https://junka.net/blog</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
