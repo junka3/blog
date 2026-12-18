@@ -235,8 +235,8 @@
       <name>Junka</name>
     </author>
     <category term="日記" scheme="https://junka.net/blog/categories/%E6%97%A5%E8%A8%98/"/>
-    <category term="出産" scheme="https://junka.net/blog/tags/%E5%87%BA%E7%94%A3/"/>
     <category term="子育て" scheme="https://junka.net/blog/tags/%E5%AD%90%E8%82%B2%E3%81%A6/"/>
+    <category term="出産" scheme="https://junka.net/blog/tags/%E5%87%BA%E7%94%A3/"/>
     <id>https://junka.net/blog/2016/02/5026/</id>
     <link href="https://junka.net/blog/2016/02/5026/"/>
     <published>2016-02-04T03:00:59.000Z</published>
